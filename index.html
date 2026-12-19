@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CourseFlow — Smart Course Planning &amp; Learning Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar container">
+    <a class="brand" href="index.html"><span class="brand-mark">≡</span><span>CourseFlow</span></a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#platform">Platform</a><a href="#roles">For Universities</a>
+      <a href="pages/catalogue.html">Course Catalogue</a><a href="pages/planner.html">Semester Planner</a>
+    </nav>
+    <div class="top-actions">
+      <a class="btn btn-outline" href="pages/dashboard.html">Open Workspace</a>
+      <a class="btn btn-primary" href="pages/planner.html">Launch Planner</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge badge-lav"><span class="material-symbol">verified</span>&nbsp; Fall 2026 Academic Release</span>
+          <h1>Degree planning and daily coursework in one workspace.</h1>
+          <p>CourseFlow connects prerequisite-aware semester planning, conflict-free weekly timetabling, and syllabus management for students, faculty, and academic registrars.</p>
+          <div class="degree-check">
+            <span class="material-symbol" style="color:var(--violet)">school</span>
+            <select id="programme-select" aria-label="Select degree programme"><option>B.Sc. Computer Science (120 cr)</option><option>B.Sc. Data Science &amp; AI (120 cr)</option><option>B.Eng. Software Engineering (128 cr)</option></select>
+            <a class="btn btn-navy" href="pages/planner.html">Build Fall 2026 Plan</a>
+          </div>
+          <div class="proofs"><span><span class="material-symbol">check_circle</span>Live prerequisite validation</span><span><span class="material-symbol">check_circle</span>Zero-overlap timetable engine</span><span><span class="material-symbol">check_circle</span>WCAG AA accessible</span></div>
+        </div>
+        <div class="preview">
+          <div class="preview-head"><strong><span class="material-symbol">calendar_month</span> Fall 2026 · Semester Plan Preview</strong><span class="badge badge-lav">15 / 18 cr</span></div>
+          <div class="preview-body">
+            <div class="preview-image"><img src="assets/images/campus-workspace.png" alt="Modern university study workspace"><div class="preview-status"><small>Degree Audit Status</small><strong>96 of 120 Credits Completed (80%)</strong></div></div>
+            <div class="preview-cards">
+              <div class="mini-card"><div><span class="mono">CS-301</span><span class="badge badge-success">Cleared</span></div><strong>Algorithms &amp; Complexity</strong><p>Mon, Wed · 09:00–10:30 · 4 cr</p></div>
+              <div class="mini-card"><div><span class="mono">CS-340</span><span class="badge badge-lav">Core</span></div><strong>Machine Learning Foundations</strong><p>Tue, Thu · 10:30–12:00 · 4 cr</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="trust"><div class="container trust-grid"><div><strong>42+</strong><span>Academic departments</span></div><div><strong>1,280</strong><span>Catalogued courses</span></div><div><strong>99.4%</strong><span>Conflict-free timetables</span></div><div><strong>3 Roles</strong><span>Student, Faculty, Admin</span></div></div></section>
+    <section class="roles" id="roles"><div class="container">
+      <div class="section-head"><div><h2>Built for every academic role</h2><p>Switch between student degree planning, faculty curriculum delivery, and institutional administration.</p></div>
+        <div class="tabs" role="tablist" aria-label="Platform roles"><button class="tab active" data-role="student" role="tab"><span class="material-symbol">person</span>Students</button><button class="tab" data-role="faculty" role="tab"><span class="material-symbol">co_present</span>Faculty</button><button class="tab" data-role="admin" role="tab"><span class="material-symbol">admin_panel_settings</span>Admins</button></div>
+      </div>
+      <div class="role-grid" id="role-panel"></div>
+    </div></section>
+    <section class="cta" id="platform"><div class="container cta-row"><div><h2>Explore the Fall 2026 Student Workspace</h2><p>Jump directly into Maya Lin’s Computer Science degree dashboard, interactive semester timetable, and course catalogue.</p></div><div class="cta-actions"><a class="btn btn-primary" href="pages/dashboard.html">Open Student Dashboard</a><a class="btn" style="background:var(--navy-2);color:#fff" href="pages/catalogue.html">Browse Catalogue</a></div></div></section>
+  </main>
+  <footer class="landing-footer"><div class="container footer-row"><p>CourseFlow Academic Platform · Fall 2026 Edition</p><div><a href="pages/dashboard.html">Student Portal</a><a href="pages/planner.html">Timetable Planner</a><a href="pages/catalogue.html">Catalogue</a></div></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
